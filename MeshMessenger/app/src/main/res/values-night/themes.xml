@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme -->
+    <style name="Theme.MeshMessenger" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/dark_surface</item>
+        <item name="android:navigationBarColor">@color/dark_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorPrimaryDark">@color/primary_variant</item>
+        <item name="android:colorAccent">@color/secondary</item>
+    </style>
+    
+    <!-- Splash screen for dark theme -->
+    <style name="Theme.MeshMessenger.Splash" parent="Theme.MeshMessenger">
+        <item name="android:windowBackground">@drawable/splash_background_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">MeshMessenger</string>
+    
+    <!-- Authentication -->
+    <string name="auth_welcome_title">Добро пожаловать</string>
+    <string name="auth_welcome_subtitle">Безопасный мессенджер с mesh-сетью</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Пароль</string>
+    <string name="auth_login_button">Войти</string>
+    <string name="auth_register_button">Регистрация</string>
+    <string name="auth_forgot_password">Забыли пароль?</string>
+    <string name="auth_no_account">Нет аккаунта?</string>
+    <string name="auth_have_account">Уже есть аккаунт?</string>
+    <string name="auth_verify_email">Проверьте почту для подтверждения</string>
+    <string name="auth_email_sent">Письмо отправлено на %1$s</string>
+    
+    <!-- Chat -->
+    <string name="chat_title">Чаты</string>
+    <string name="chat_search_hint">Поиск контактов</string>
+    <string name="chat_message_hint">Сообщение…</string>
+    <string name="chat_send">Отправить</string>
+    <string name="chat_attachment">Прикрепить</string>
+    <string name="chat_camera">Камера</string>
+    <string name="chat_gallery">Галерея</string>
+    <string name="chat_file">Файл</string>
+    <string name="chat_encrypted">Зашифровано</string>
+    <string name="chat_delivered">Доставлено</string>
+    <string name="chat_read">Прочитано</string>
+    <string name="chat_sending">Отправка…</string>
+    <string name="chat_failed">Ошибка</string>
+    <string name="chat_retry">Повторить</string>
+    <string name="chat_delete_message">Удалить сообщение</string>
+    <string name="chat_copy">Копировать</string>
+    <string name="chat_forward">Переслать</string>
+    
+    <!-- Contacts -->
+    <string name="contacts_title">Контакты</string>
+    <string name="contacts_add">Добавить контакт</string>
+    <string name="contacts_search">Поиск по email</string>
+    <string name="contacts_empty">Нет контактов</string>
+    <string name="contacts_invite">Пригласить</string>
+    <string name="contacts_block">Заблокировать</string>
+    <string name="contacts_remove">Удалить</string>
+    
+    <!-- Mesh Network -->
+    <string name="mesh_title">Mesh-сеть</string>
+    <string name="mesh_scanning">Поиск устройств…</string>
+    <string name="mesh_connected">Подключено</string>
+    <string name="mesh_disconnected">Нет соединения</string>
+    <string name="mesh_server_mode">Сервер</string>
+    <string name="mesh_client_mode">Клиент</string>
+    <string name="mesh_nearby_devices">Устройства поблизости</string>
+    <string name="mesh_no_devices">Устройств нет</string>
+    <string name="mesh_connecting">Подключение…</string>
+    <string name="mesh_transfer_progress">Передача: %1$d%%</string>
+    <string name="mesh_transfer_complete">Передача завершена</string>
+    <string name="mesh_transfer_failed">Ошибка передачи</string>
+    <string name="mesh_permission_required">Требуется разрешение</string>
+    <string name="mesh_permission_denied">Разрешение отклонено</string>
+    
+    <!-- Network Status -->
+    <string name="status_online">Онлайн</string>
+    <string name="status_offline">Офлайн</string>
+    <string name="status_mesh">Mesh-режим</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_no_internet">Нет интернета</string>
+    <string name="status_syncing">Синхронизация…</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_messages">Сообщения</string>
+    <string name="notification_channel_mesh">Mesh-сеть</string>
+    <string name="notification_new_message">Новое сообщение</string>
+    <string name="notification_from">От %1$s</string>
+    <string name="notification_tap_to_open">Нажмите для открытия</string>
+    <string name="notification_device_found">Найдено устройство</string>
+    <string name="notification_sync_complete">Синхронизация завершена</string>
+    
+    <!-- Errors -->
+    <string name="error_generic">Произошла ошибка</string>
+    <string name="error_network">Проблема с сетью</string>
+    <string name="error_auth">Ошибка авторизации</string>
+    <string name="error_encryption">Ошибка шифрования</string>
+    <string name="error_file_not_found">Файл не найден</string>
+    <string name="error_file_too_large">Файл слишком большой</string>
+    <string name="error_permission_denied">Нет разрешения</string>
+    <string name="error_location_disabled">GPS отключён</string>
+    <string name="error_bluetooth_disabled">Bluetooth отключён</string>
+    <string name="error_wifi_disabled">Wi-Fi отключён</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_profile">Профиль</string>
+    <string name="settings_privacy">Приватность</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_security">Безопасность</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_logout">Выйти</string>
+    <string name="settings_delete_account">Удалить аккаунт</string>
+    <string name="settings_dark_mode">Тёмная тема</string>
+    <string name="settings_auto_start_mesh">Автозапуск mesh</string>
+    
+    <!-- Common -->
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_delete">Удалить</string>
+    <string name="common_save">Сохранить</string>
+    <string name="common_loading">Загрузка…</string>
+    <string name="common_retry">Повторить</string>
+    <string name="common_close">Закрыть</string>
+    <string name="common_yes">Да</string>
+    <string name="common_no">Нет</string>
+    
+    <!-- Permissions -->
+    <string name="permission_location_title">Требуется доступ к местоположению</string>
+    <string name="permission_location_message">Для работы mesh-сети необходим доступ к местоположению (требуется Android)</string>
+    <string name="permission_bluetooth_title">Требуется Bluetooth</string>
+    <string name="permission_bluetooth_message">Включите Bluetooth для поиска устройств поблизости</string>
+    <string name="permission_storage_title">Доступ к файлам</string>
+    <string name="permission_storage_message">Разрешите доступ для отправки файлов</string>
+    <string name="permission_notification_title">Уведомления</string>
+    <string name="permission_notification_message">Включите уведомления о новых сообщениях</string>
+</resources>
