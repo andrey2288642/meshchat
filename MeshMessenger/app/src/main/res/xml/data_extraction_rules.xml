@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude sensitive data from cloud backup -->
+        <exclude domain="database" path="meshmessenger.db"/>
+        <exclude domain="sharedpref" path="crypto_keys.xml"/>
+        <exclude domain="file" path="datastore"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Allow transfer to new device (encrypted data will be re-encrypted) -->
+        <include domain="database" path="."/>
+        <include domain="sharedpref" path="."/>
+        <include domain="file" path="."/>
+    </device-transfer>
+</data-extraction-rules>

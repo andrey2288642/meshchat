@@ -1,0 +1,37 @@
+{
+  "project": {
+    "name": "MeshMessenger",
+    "description": "Secure mesh messaging application with offline P2P communication"
+  },
+  "modules": [
+    "app",
+    "core:common",
+    "core:crypto",
+    "core:datastore",
+    "feature:auth",
+    "feature:chat",
+    "feature:mesh",
+    "data",
+    "domain"
+  ],
+  "build_config": {
+    "compileSdk": 34,
+    "minSdk": 26,
+    "targetSdk": 34,
+    "javaVersion": "17",
+    "kotlinVersion": "1.9.20"
+  },
+  "firebase": {
+    "required": true,
+    "services": ["auth", "firestore", "storage", "messaging"],
+    "config_file": "google-services.json"
+  },
+  "permissions": {
+    "network": ["INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_WIFI_STATE", "CHANGE_WIFI_STATE"],
+    "bluetooth": ["BLUETOOTH", "BLUETOOTH_ADMIN", "BLUETOOTH_SCAN", "BLUETOOTH_ADVERTISE", "BLUETOOTH_CONNECT"],
+    "location": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+    "storage": ["READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE", "READ_MEDIA_IMAGES", "READ_MEDIA_VIDEO"],
+    "notifications": ["POST_NOTIFICATIONS", "VIBRATE"],
+    "foreground": ["FOREGROUND_SERVICE", "FOREGROUND_SERVICE_DATA_SYNC", "FOREGROUND_SERVICE_LOCATION"]
+  }
+}

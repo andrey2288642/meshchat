@@ -1,0 +1,39 @@
+```
+# Dependencies
+node_modules/
+.gradle/
+build/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Distribution / packaging
+.dist/
+*.tar.gz
+*.whl
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

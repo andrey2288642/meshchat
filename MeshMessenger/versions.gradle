@@ -1,0 +1,85 @@
+// Version catalog for MeshMessenger project
+// All dependencies versions are defined here for consistency
+
+ext {
+    // Android Build Tools
+    agp_version = '8.1.2'
+    kotlin_version = '1.9.20'
+    
+    // Core AndroidX
+    core_ktx_version = '1.12.0'
+    appcompat_version = '1.6.1'
+    activity_ktx_version = '1.8.1'
+    fragment_ktx_version = '1.6.2'
+    
+    // Lifecycle
+    lifecycle_version = '2.6.2'
+    
+    // Room Database
+    room_version = '2.6.1'
+    sqlcipher_version = '4.5.4'
+    
+    // Navigation
+    navigation_version = '2.7.5'
+    
+    // Work Manager
+    work_version = '2.9.0'
+    
+    // Jetpack Compose
+    compose_bom_version = '2023.10.01'
+    compose_compiler_version = '1.5.4'
+    material3_version = '1.1.2'
+    material_icons_version = '1.5.4'
+    
+    // Dependency Injection - Hilt
+    hilt_version = '2.48.1'
+    hilt_navigation_version = '1.1.0'
+    
+    // Firebase
+    firebase_bom_version = '32.7.0'
+    
+    // Google Play Services
+    nearby_connections_version = '1.1.0'
+    play_services_auth_version = '20.7.0'
+    
+    // Coroutines
+    coroutines_version = '1.7.3'
+    coroutines_android_version = '1.7.3'
+    
+    // Networking (for custom server fallback)
+    okhttp_version = '4.12.0'
+    retrofit_version = '2.9.0'
+    ktor_version = '2.3.7'
+    
+    // Serialization
+    kotlinx_serialization_version = '1.6.1'
+    gson_version = '2.10.1'
+    
+    // Image Loading
+    coil_version = '2.5.0'
+    glide_version = '4.16.0'
+    
+    // Crypto
+    libsignal_version = '0.46.0'
+    tink_version = '1.11.0'
+    
+    // DataStore
+    datastore_version = '1.0.0'
+    
+    // Testing
+    junit_version = '4.13.2'
+    junit_ext_version = '1.1.5'
+    espresso_version = '3.5.1'
+    mockk_version = '1.13.8'
+    turbine_version = '1.0.0'
+    arch_testing_version = '2.2.0'
+    
+    // Utilities
+    timber_version = '5.0.1'
+    lottie_version = '6.2.0'
+    constraintlayout_version = '2.1.4'
+    swipeRefreshLayout_version = '1.1.0'
+    recyclerView_version = '1.3.2'
+    cardview_version = '1.0.0'
+    material_version = '1.10.0'
+}
